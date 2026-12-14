@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/style.css?v=3034c02abd">
+<link rel="stylesheet" href="../../assets/style.css?v=e9a521807c">
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -39,6 +39,7 @@
   <ul class="chips chips--grande"><li>Pentaho Data Integration</li><li>Python</li><li>Selenium</li><li>SQL</li><li>API REST</li><li>ERP SIGE Cloud</li></ul>
   <div class="botoes"><a class="botao botao--primario" href="https://www.linkedin.com/posts/dadosbi-luisfjacovine_fala-rede-passando-aqui-pra-mostrar-uma-ugcPost-7353158280447148032-idEU/" target="_blank" rel="noopener">Post com o vídeo no LinkedIn</a><a class="botao botao--primario" href="https://www.linkedin.com/pulse/loop-pentaho-padr%C3%A3o-para-extra%C3%A7%C3%A3o-de-apis-com-luis-fernando-jacovine-qulqf/" target="_blank" rel="noopener">Artigo: loop no Pentaho para APIs paginadas</a></div>
   <section class="bloco"><h2>Resultados</h2><div class="metricas"><div class="metrica"><p class="metrica__nome">Tempo da atualização</p><p class="metrica__valor"><span class="metrica__depois">−50%</span></p></div><div class="metrica"><p class="metrica__nome">Operação sem erros</p><p class="metrica__valor"><span class="metrica__depois">6 meses</span></p></div><div class="metrica"><p class="metrica__nome">Primeira versão pronta em</p><p class="metrica__valor"><span class="metrica__depois">&lt; 8 h</span></p></div></div></section>
+  
   <section class="bloco"><h2>Como funciona</h2><ol class="fluxo"><li><strong>Extração da API</strong><span>Um loop no Pentaho percorre a API paginada do ERP e grava os produtos num banco SQL local.</span></li><li><strong>Download</strong><span>Python com Selenium baixa a tabela de preços principal do ERP.</span></li><li><strong>Formatação</strong><span>O arquivo vai para a pasta do projeto, no padrão de importação do sistema.</span></li><li><strong>Comparação</strong><span>Os preços são recalculados a partir do banco, e só os produtos que mudaram seguem adiante.</span></li><li><strong>Upload</strong><span>O Selenium sobe no ERP apenas os produtos com preço alterado.</span></li><li><strong>Log e aviso</strong><span>A execução é registrada em log, e um e-mail avisa a conclusão.</span></li></ol></section>
   <section class="bloco texto"><h2>O problema</h2>
 <p>Numa loja de autopeças, toda nota fiscal de compra mudava o custo dos itens. O responsável atualizava

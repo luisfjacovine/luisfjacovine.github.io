@@ -7,20 +7,19 @@ resumo: >-
 frente: Infra
 contexto: Intuitiva BI
 periodo: desde 2024
+capa: img/servidor-proprio-docker/arquitetura.svg
 capa_numero: "6 contêineres"
 capa_rotulo: "em Docker, cada um com seu túnel"
 ordem: 10
 stack: [Windows Server, Hyper-V, Ubuntu Server, Docker, Portainer, n8n, MySQL, SQL Server, Metabase, Nextcloud, Cloudflare Tunnel]
-fluxo_titulo: Arquitetura
-fluxo:
-  - titulo: Windows Server 2016
-    detalhe: Host físico com Hyper-V.
-  - titulo: VM Ubuntu Server
-    detalhe: Docker, administrado pelo Portainer.
-  - titulo: Contêineres
-    detalhe: n8n, MySQL, SQL Server, Metabase e Nextcloud.
-  - titulo: Cloudflare Tunnel
-    detalhe: Um túnel por aplicação para o acesso externo.
+diagrama:
+  src: img/servidor-proprio-docker/arquitetura.svg
+  alt: >-
+    Diagrama: o navegador acessa a Cloudflare, que leva por túneis próprios a quatro aplicações num
+    servidor em casa (Windows Server com Hyper-V, máquina virtual Ubuntu e Docker com seis contêineres).
+  legenda: >-
+    Do navegador ao contêiner: cada aplicação publicada tem seu túnel da Cloudflare. Os bancos de dados
+    ficam sem túnel, e à direita está o que roda no servidor.
 ---
 
 ## Por quê

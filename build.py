@@ -145,6 +145,22 @@ def card(c: dict) -> str:
 </article>"""
 
 
+def diagrama(c: dict) -> str:
+    dg = c.get("diagrama")
+    if not dg:
+        return ""
+    if not imagem_existe(dg["src"]):
+        avisos.append(f"{c['slug']}: diagrama não encontrado ({dg['src']})")
+        return ""
+    src = "../../" + dg["src"]
+    return (
+        f'<section class="bloco"><h2>{esc(dg.get("titulo", "Arquitetura"))}</h2>'
+        f'<figure class="diagrama"><a href="{esc(src)}" target="_blank" rel="noopener">'
+        f'<img src="{esc(src)}" alt="{esc(dg.get("alt", dg.get("legenda", "")))}"></a>'
+        f'<figcaption>{esc(dg.get("legenda", ""))}</figcaption></figure></section>'
+    )
+
+
 def fluxo(c: dict) -> str:
     passos = c.get("fluxo") or []
     if not passos:
@@ -255,6 +271,7 @@ def pagina_case(site: dict, c: dict, anterior: dict | None, proximo: dict | None
   <ul class="chips chips--grande">{stack}</ul>
   {links_html}
   {metricas(c)}
+  {diagrama(c)}
   {fluxo(c)}
   <section class="bloco texto">{c['corpo_html']}</section>
   {grafico(c)}
