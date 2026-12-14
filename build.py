@@ -22,6 +22,11 @@ SAIDA = RAIZ / "docs"
 avisos: list[str] = []
 
 
+def versao(arquivo: str) -> str:
+    import hashlib
+    return hashlib.sha256((SRC / "assets" / arquivo).read_bytes()).hexdigest()[:10]
+
+
 def esc(texto) -> str:
     return html.escape(str(texto or ""), quote=True)
 
@@ -68,7 +73,7 @@ def cabeca(site: dict, titulo: str, descricao: str, caminho: str, raiz: str) -> 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{raiz}assets/style.css">
+<link rel="stylesheet" href="{raiz}assets/style.css?v={versao('style.css')}">
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -108,7 +113,7 @@ def rodape(site: dict, raiz: str = "") -> str:
     <p class="rodape__nota">© {ano} {esc(site['nome'])} · {esc(site['local'])}</p>
   </div>
 </footer>
-<script src="{raiz}assets/app.js" defer></script>
+<script src="{raiz}assets/app.js?v={versao('app.js')}" defer></script>
 </body>
 </html>
 """
@@ -199,7 +204,7 @@ def video(c: dict) -> str:
     poster = f' poster="../../{esc(v["poster"])}"' if v.get("poster") and imagem_existe(v["poster"]) else ""
     return (
         f'<section class="bloco"><h2>{esc(v.get("titulo", "Demonstração"))}</h2>'
-        f'<figure class="video"><video controls preload="none" playsinline{poster}>'
+        f'<figure class="video"><video controls preload="none" playsinline style="width:100%;max-width:100%;height:auto"{poster}>'
         f'<source src="../../{esc(v["src"])}" type="video/mp4"></video>'
         f'<figcaption>{esc(v.get("legenda", ""))}</figcaption></figure></section>'
     )

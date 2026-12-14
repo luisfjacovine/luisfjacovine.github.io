@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Central da Copa Draft: o campeonato com robô próprio · Luís F. Jacovine</title>
-<meta name="description" content="Campeonato de futebol virtual entre amigos com site próprio, robô que registra as partidas com gamepad virtual e IA de visão, banco MySQL, publicação automática e painel no Power BI.">
+<meta name="description" content="Campeonato de futebol virtual entre amigos com site próprio de estatísticas, robô que registra as partidas com gamepad virtual e IA de visão, banco MySQL, publicação automática e painel no Power BI.">
 <link rel="canonical" href="https://luisfjacovine.github.io/projetos/central-copa-draft/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Central da Copa Draft: o campeonato com robô próprio · Luís F. Jacovine">
-<meta property="og:description" content="Campeonato de futebol virtual entre amigos com site próprio, robô que registra as partidas com gamepad virtual e IA de visão, banco MySQL, publicação automática e painel no Power BI.">
+<meta property="og:description" content="Campeonato de futebol virtual entre amigos com site próprio de estatísticas, robô que registra as partidas com gamepad virtual e IA de visão, banco MySQL, publicação automática e painel no Power BI.">
 <meta property="og:url" content="https://luisfjacovine.github.io/projetos/central-copa-draft/">
 <meta property="og:locale" content="pt_BR">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../assets/style.css?v=3034c02abd">
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -34,15 +34,15 @@
   <a class="voltar" href="../../#projetos">← Todos os projetos</a>
   <p class="case__frente">Automação</p>
   <h1>Central da Copa Draft: o campeonato com robô próprio</h1>
-  <p class="case__lead">Campeonato de futebol virtual entre amigos com site próprio, robô que registra as partidas com gamepad virtual e IA de visão, banco MySQL, publicação automática e painel no Power BI.</p>
+  <p class="case__lead">Campeonato de futebol virtual entre amigos com site próprio de estatísticas, robô que registra as partidas com gamepad virtual e IA de visão, banco MySQL, publicação automática e painel no Power BI.</p>
   <ul class="case__meta"><li>Projeto autoral</li></ul>
-  <ul class="chips chips--grande"><li>Python</li><li>JavaScript</li><li>MySQL</li><li>Visão computacional</li><li>Power BI</li></ul>
+  <ul class="chips chips--grande"><li>Python</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>MySQL</li><li>Visão computacional</li><li>Power BI</li></ul>
   
   
   <section class="bloco"><h2>Como funciona</h2><ol class="fluxo"><li><strong>Partida</strong><span>Jogada no videogame.</span></li><li><strong>BagreBot</strong><span>Robô em Python com gamepad virtual e IA de visão que registra a partida.</span></li><li><strong>MySQL</strong><span>Partidas, resultados e tabela do campeonato.</span></li><li><strong>Publicação</strong><span>Arquivos JSON gerados do banco e site publicado automaticamente.</span></li><li><strong>Site e Power BI</strong><span>O site do campeonato e um painel com as estatísticas.</span></li></ol></section>
   <section class="bloco texto"><h2>O que é</h2>
-<p>Um campeonato de futebol virtual entre amigos, com site próprio e um robô, o <strong>BagreBot</strong>, que cuida
-do registro das partidas.</p>
+<p>Um campeonato de futebol virtual entre amigos, já na quarta temporada, com um site próprio de
+estatísticas e um robô, o <strong>BagreBot</strong>, que cuida do registro das partidas.</p>
 <h2>O que eu fiz</h2>
 <ul>
 <li><strong>BagreBot</strong>, em Python: controla o jogo por um <strong>gamepad virtual</strong> e usa <strong>IA de visão</strong> para
@@ -52,10 +52,20 @@ do registro das partidas.</p>
 <li>Rotinas para os casos especiais: corrigir uma partida, lançar uma partida manualmente e montar o
   mata-mata.</li>
 <li><strong>Painel do campeonato no Power BI</strong>.</li>
+</ul>
+<h2>O site</h2>
+<ul>
+<li><strong>Início, classificação e rodadas</strong>, com o destaque de cada partida e as zonas de semifinal e
+  playoffs.</li>
+<li><strong>220 jogadores e 11 times</strong>, cada jogador com perfil próprio: gols, assistências, participações,
+  rating médio, minutos e um radar de performance.</li>
+<li><strong>Rankings e scout avançado</strong> por ataque, criação, defesa, goleiros, físico e disciplina, com um
+  gráfico de dispersão para cruzar duas métricas.</li>
+<li><strong>Comparador de jogadores</strong>, consulta à base de jogadores do jogo e <strong>auditoria do save</strong> do jogo.</li>
 </ul></section>
   
   
-  
+  <section class="bloco"><h2>Telas</h2><div class="galeria"><figure><a href="../../img/central-copa-draft/inicio.webp" target="_blank" rel="noopener"><img src="../../img/central-copa-draft/inicio.webp" alt="Página inicial: os jogos da rodada com o destaque de cada partida e a classificação, com as zonas de semifinal e playoffs. Os apelidos dos participantes estão ocultos." loading="lazy"></a><figcaption>Página inicial: os jogos da rodada com o destaque de cada partida e a classificação, com as zonas de semifinal e playoffs. Os apelidos dos participantes estão ocultos.</figcaption></figure><figure><a href="../../img/central-copa-draft/scout.webp" target="_blank" rel="noopener"><img src="../../img/central-copa-draft/scout.webp" alt="Scout avançado: gráfico de dispersão que cruza duas métricas à escolha (aqui, gols e taxa de conversão), com filtro de jogos mínimos e cor por time." loading="lazy"></a><figcaption>Scout avançado: gráfico de dispersão que cruza duas métricas à escolha (aqui, gols e taxa de conversão), com filtro de jogos mínimos e cor por time.</figcaption></figure><figure><a href="../../img/central-copa-draft/jogador.webp" target="_blank" rel="noopener"><img src="../../img/central-copa-draft/jogador.webp" alt="Perfil do jogador: gols, assistências, participações, rating médio, minutos e jogos, com um radar de performance por fundamento." loading="lazy"></a><figcaption>Perfil do jogador: gols, assistências, participações, rating médio, minutos e jogos, com um radar de performance por fundamento.</figcaption></figure></div></section>
   <nav class="navcase" aria-label="Outros projetos"><a href="../../projetos/painel-ssi-linkedin/">← Painel do meu Social Selling Index do LinkedIn</a><a class="navcase__prox" href="../../projetos/servidor-proprio-docker/">Servidor próprio com Docker e Cloudflare Tunnel →</a></nav>
 </main>
 
@@ -68,6 +78,6 @@ do registro das partidas.</p>
     <p class="rodape__nota">© 2026 Luís Fernando Jacovine Lopes · Viçosa – MG</p>
   </div>
 </footer>
-<script src="../../assets/app.js" defer></script>
+<script src="../../assets/app.js?v=d00e543982" defer></script>
 </body>
 </html>

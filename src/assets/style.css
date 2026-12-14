@@ -23,7 +23,7 @@ body {
   font: 400 16px/1.65 var(--corpo);
   -webkit-font-smoothing: antialiased;
 }
-img { max-width: 100%; display: block; }
+img, video { max-width: 100%; height: auto; display: block; }
 a { color: var(--petroleo); }
 h1, h2, h3 { font-family: var(--titulo); color: var(--petroleo); line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 0.5em; }
 h1 { font-size: clamp(2.1rem, 6vw, 3.6rem); font-weight: 800; color: #000001; }
