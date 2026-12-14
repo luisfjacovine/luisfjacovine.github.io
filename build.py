@@ -189,6 +189,22 @@ def grafico(c: dict) -> str:
     return f'<section class="bloco"><h2>{esc(g["titulo"])}</h2><ul class="barras">{"".join(linhas)}</ul>{nota}</section>'
 
 
+def video(c: dict) -> str:
+    v = c.get("video")
+    if not v:
+        return ""
+    if not imagem_existe(v["src"]):
+        avisos.append(f"{c['slug']}: vídeo não encontrado ({v['src']})")
+        return ""
+    poster = f' poster="../../{esc(v["poster"])}"' if v.get("poster") and imagem_existe(v["poster"]) else ""
+    return (
+        f'<section class="bloco"><h2>{esc(v.get("titulo", "Demonstração"))}</h2>'
+        f'<figure class="video"><video controls preload="none" playsinline{poster}>'
+        f'<source src="../../{esc(v["src"])}" type="video/mp4"></video>'
+        f'<figcaption>{esc(v.get("legenda", ""))}</figcaption></figure></section>'
+    )
+
+
 def galeria(c: dict) -> str:
     figs = []
     for im in c["imagens"]:
@@ -237,6 +253,7 @@ def pagina_case(site: dict, c: dict, anterior: dict | None, proximo: dict | None
   {fluxo(c)}
   <section class="bloco texto">{c['corpo_html']}</section>
   {grafico(c)}
+  {video(c)}
   {galeria(c)}
   {''.join(nav)}
 </main>

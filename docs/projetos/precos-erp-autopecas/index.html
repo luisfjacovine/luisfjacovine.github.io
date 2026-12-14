@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atualização automática de preços num ERP de autopeças · Luís F. Jacovine</title>
-<meta name="description" content="A cada nota fiscal de compra lançada no ERP, as tabelas de preço (cotação, parcelado e à vista) se atualizam sozinhas: metade do tempo e 6 meses sem erros.">
+<meta name="description" content="A cada nota fiscal de compra, as tabelas de preço (cotação, parcelado e à vista) se atualizam sozinhas no ERP, com o Pentaho orquestrando Python, Selenium e SQL: metade do tempo e 6 meses sem erros.">
 <link rel="canonical" href="https://luisfjacovine.github.io/projetos/precos-erp-autopecas/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Atualização automática de preços num ERP de autopeças · Luís F. Jacovine">
-<meta property="og:description" content="A cada nota fiscal de compra lançada no ERP, as tabelas de preço (cotação, parcelado e à vista) se atualizam sozinhas: metade do tempo e 6 meses sem erros.">
+<meta property="og:description" content="A cada nota fiscal de compra, as tabelas de preço (cotação, parcelado e à vista) se atualizam sozinhas no ERP, com o Pentaho orquestrando Python, Selenium e SQL: metade do tempo e 6 meses sem erros.">
 <meta property="og:url" content="https://luisfjacovine.github.io/projetos/precos-erp-autopecas/">
 <meta property="og:locale" content="pt_BR">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
@@ -34,26 +34,39 @@
   <a class="voltar" href="../../#projetos">← Todos os projetos</a>
   <p class="case__frente">Automação</p>
   <h1>Atualização automática de preços num ERP de autopeças</h1>
-  <p class="case__lead">A cada nota fiscal de compra lançada no ERP, as tabelas de preço (cotação, parcelado e à vista) se atualizam sozinhas: metade do tempo e 6 meses sem erros.</p>
-  <ul class="case__meta"><li>Projeto freelance</li></ul>
-  <ul class="chips chips--grande"><li>Python</li><li>Selenium</li><li>SQL</li><li>API REST</li><li>Pentaho</li></ul>
-  
+  <p class="case__lead">A cada nota fiscal de compra, as tabelas de preço (cotação, parcelado e à vista) se atualizam sozinhas no ERP, com o Pentaho orquestrando Python, Selenium e SQL: metade do tempo e 6 meses sem erros.</p>
+  <ul class="case__meta"><li>Projeto freelance</li><li>2025</li></ul>
+  <ul class="chips chips--grande"><li>Pentaho Data Integration</li><li>Python</li><li>Selenium</li><li>SQL</li><li>API REST</li><li>ERP SIGE Cloud</li></ul>
+  <div class="botoes"><a class="botao botao--primario" href="https://www.linkedin.com/posts/dadosbi-luisfjacovine_fala-rede-passando-aqui-pra-mostrar-uma-ugcPost-7353158280447148032-idEU/" target="_blank" rel="noopener">Post com o vídeo no LinkedIn</a><a class="botao botao--primario" href="https://www.linkedin.com/pulse/loop-pentaho-padr%C3%A3o-para-extra%C3%A7%C3%A3o-de-apis-com-luis-fernando-jacovine-qulqf/" target="_blank" rel="noopener">Artigo: loop no Pentaho para APIs paginadas</a></div>
   <section class="bloco"><h2>Resultados</h2><div class="metricas"><div class="metrica"><p class="metrica__nome">Tempo da atualização</p><p class="metrica__valor"><span class="metrica__depois">−50%</span></p></div><div class="metrica"><p class="metrica__nome">Operação sem erros</p><p class="metrica__valor"><span class="metrica__depois">6 meses</span></p></div><div class="metrica"><p class="metrica__nome">Primeira versão pronta em</p><p class="metrica__valor"><span class="metrica__depois">&lt; 8 h</span></p></div></div></section>
-  <section class="bloco"><h2>Como funciona</h2><ol class="fluxo"><li><strong>Nota fiscal de compra</strong><span>Lançada no ERP, muda o custo dos itens.</span></li><li><strong>API do ERP</strong><span>Extração para um banco SQL local.</span></li><li><strong>Recálculo</strong><span>Só dos itens que mudaram.</span></li><li><strong>Selenium</strong><span>Baixa e sobe a tabela de preços no ERP.</span></li></ol></section>
+  <section class="bloco"><h2>Como funciona</h2><ol class="fluxo"><li><strong>Extração da API</strong><span>Um loop no Pentaho percorre a API paginada do ERP e grava os produtos num banco SQL local.</span></li><li><strong>Download</strong><span>Python com Selenium baixa a tabela de preços principal do ERP.</span></li><li><strong>Formatação</strong><span>O arquivo vai para a pasta do projeto, no padrão de importação do sistema.</span></li><li><strong>Comparação</strong><span>Os preços são recalculados a partir do banco, e só os produtos que mudaram seguem adiante.</span></li><li><strong>Upload</strong><span>O Selenium sobe no ERP apenas os produtos com preço alterado.</span></li><li><strong>Log e aviso</strong><span>A execução é registrada em log, e um e-mail avisa a conclusão.</span></li></ol></section>
   <section class="bloco texto"><h2>O problema</h2>
-<p>Cada compra mudava o custo dos itens, e as tabelas de preço (cotação, parcelado e à vista) precisavam
-ser refeitas no ERP.</p>
+<p>Numa loja de autopeças, toda nota fiscal de compra mudava o custo dos itens. O responsável atualizava
+os preços de venda à mão e depois recalculava as margens para refazer as tabelas de preço (cotação,
+parcelado e à vista). Era um trabalho repetitivo, cheio de cliques e fácil de errar.</p>
 <h2>O que eu fiz</h2>
 <ul>
-<li>Extração dos dados pela <strong>API do ERP</strong> para um <strong>banco SQL local</strong>.</li>
-<li><strong>Recálculo dos preços só dos itens que mudaram</strong>.</li>
-<li>Download e upload da tabela de preços no ERP com <strong>Selenium</strong>.</li>
-<li>A primeira versão ficou pronta em menos de 8 horas; depois <strong>migrei a rotina para o Pentaho</strong>.</li>
+<li>Um <strong>job no Pentaho Data Integration</strong> que orquestra a rotina de ponta a ponta, chamando scripts em
+  Python e consultas SQL.</li>
+<li><strong>Extração pela API do ERP</strong> com um loop que percorre as páginas e sabe a hora de parar: quando o
+  cadastro cresce, não é preciso mexer no código. Expliquei o padrão
+  <a href="https://www.linkedin.com/pulse/loop-pentaho-padr%C3%A3o-para-extra%C3%A7%C3%A3o-de-apis-com-luis-fernando-jacovine-qulqf/">num artigo no LinkedIn</a>.</li>
+<li><strong>Python com Selenium</strong> para baixar a tabela de preços do ERP e, no fim, subir só os produtos
+  alterados.</li>
+<li><strong>Recálculo em SQL</strong> e comparação com a tabela original, filtrando apenas os itens que realmente
+  mudaram.</li>
+<li><strong>Log de cada execução</strong> e e-mail de conclusão.</li>
 </ul>
 <h2>Resultado</h2>
-<p>O tempo da atualização de preços caiu 50%, e a rotina operou 6 meses sem erros.</p></section>
+<ul>
+<li>50% menos tempo na atualização de preços, sem o erro humano da digitação.</li>
+<li>6 meses rodando sem erros. Depois disso, ajustei os steps numa manutenção.</li>
+<li>A primeira versão ficou pronta em menos de 8 horas, e o tempo economizado pagou o projeto em
+  poucos dias.</li>
+</ul></section>
   
-  
+  <section class="bloco"><h2>Demonstração</h2><figure class="video"><video controls preload="none" playsinline poster="../../img/precos-erp-autopecas/demonstracao.webp"><source src="../../img/precos-erp-autopecas/demonstracao.mp4" type="video/mp4"></video><figcaption>A automação rodando: download da tabela, formatação, comparação dos preços, upload só dos produtos alterados e e-mail de conclusão.</figcaption></figure></section>
+  <section class="bloco"><h2>Telas</h2><div class="galeria"><figure><a href="../../img/precos-erp-autopecas/job-geral.webp" target="_blank" rel="noopener"><img src="../../img/precos-erp-autopecas/job-geral.webp" alt="O job geral no Pentaho, executado com sucesso de ponta a ponta: produtos, download e cópia da tabela, sincronização de preços, triagem, upload e monitoramento." loading="lazy"></a><figcaption>O job geral no Pentaho, executado com sucesso de ponta a ponta: produtos, download e cópia da tabela, sincronização de preços, triagem, upload e monitoramento.</figcaption></figure><figure><a href="../../img/precos-erp-autopecas/job-extracao.webp" target="_blank" rel="noopener"><img src="../../img/precos-erp-autopecas/job-extracao.webp" alt="O job de extração: limpa a tabela, cria a variável do loop e percorre a API página a página até não haver mais produtos." loading="lazy"></a><figcaption>O job de extração: limpa a tabela, cria a variável do loop e percorre a API página a página até não haver mais produtos.</figcaption></figure><figure><a href="../../img/precos-erp-autopecas/chamada-api.webp" target="_blank" rel="noopener"><img src="../../img/precos-erp-autopecas/chamada-api.webp" alt="O passo que chama a API: a URL usa a variável do loop para pedir a próxima página de produtos." loading="lazy"></a><figcaption>O passo que chama a API: a URL usa a variável do loop para pedir a próxima página de produtos.</figcaption></figure></div></section>
   <nav class="navcase" aria-label="Outros projetos"><a href="../../projetos/super-cerebro/">← Super Cérebro: minha base de conhecimento operada por agentes de IA</a><a class="navcase__prox" href="../../projetos/seo-empresa-engenharia/">SEO que mais que dobrou os cliques de uma empresa de engenharia →</a></nav>
 </main>
 

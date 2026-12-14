@@ -186,3 +186,8 @@ h3 { font-size: 1.15rem; font-weight: 700; }
   .barra { grid-template-columns: 1fr auto; }
   .barra__trilho { grid-column: 1 / -1; order: 3; }
 }
+
+/* Vídeo de demonstração */
+.video { margin: 0; background: var(--superficie); border-radius: var(--raio); padding: 0.75rem; box-shadow: var(--sombra); }
+.video video { width: 100%; border-radius: 10px; display: block; background: #000; }
+.video figcaption { color: var(--texto-2); font-size: 0.9rem; padding: 0.6rem 0.25rem 0.1rem; }
