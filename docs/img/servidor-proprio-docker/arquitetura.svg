@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 780" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif">
   <defs>
-    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
       <path d="M0,0 L10,5 L0,10 z" fill="#0f4451"/>
     </marker>
     <marker id="seta-tunel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
@@ -18,125 +18,115 @@
   <text x="40" y="80" font-size="16" fill="#50555b">Cada aplicação roda num contêiner Docker e sai para a internet por um túnel próprio da Cloudflare.</text>
 
   <!-- 1. Acesso -->
-  <g filter="url(#sombra)">
-    <rect x="40" y="315" width="170" height="150" rx="16" fill="#ffffff"/>
-  </g>
-  <g transform="translate(78,343)" stroke="#0f4451" stroke-width="3" fill="none" stroke-linejoin="round">
+  <g filter="url(#sombra)"><rect x="40" y="395" width="170" height="150" rx="16" fill="#ffffff"/></g>
+  <g transform="translate(78,423)" stroke="#0f4451" stroke-width="3" fill="none" stroke-linejoin="round">
     <rect x="0" y="0" width="64" height="42" rx="4"/>
     <path d="M22,50 L42,50 M32,42 L32,50"/>
     <rect x="74" y="8" width="22" height="40" rx="4"/>
   </g>
-  <text x="125" y="425" font-size="17" font-weight="700" fill="#0f4451" text-anchor="middle">Navegador</text>
-  <text x="125" y="447" font-size="14" fill="#50555b" text-anchor="middle">de qualquer lugar</text>
-
-  <line x1="212" y1="390" x2="262" y2="390" stroke="#0f4451" stroke-width="2.5" marker-end="url(#seta)"/>
+  <text x="125" y="505" font-size="17" font-weight="700" fill="#0f4451" text-anchor="middle">Navegador</text>
+  <text x="125" y="527" font-size="14" fill="#50555b" text-anchor="middle">de qualquer lugar</text>
+  <line x1="212" y1="470" x2="262" y2="470" stroke="#0f4451" stroke-width="2.5" marker-end="url(#seta)"/>
 
   <!-- 2. Cloudflare -->
-  <g filter="url(#sombra)">
-    <rect x="265" y="300" width="185" height="180" rx="16" fill="#ffffff"/>
-  </g>
-  <path d="M317,372 a20,20 0 0 1 10,-37 a28,28 0 0 1 52,-6 a22,22 0 0 1 36,22 a16,16 0 0 1 -6,21 z" fill="#fde3c8" stroke="#e07b22" stroke-width="2.5"/>
-  <text x="357" y="408" font-size="18" font-weight="700" fill="#0f4451" text-anchor="middle">Cloudflare</text>
-  <text x="357" y="430" font-size="14" fill="#50555b" text-anchor="middle">um túnel por aplicação,</text>
-  <text x="357" y="449" font-size="14" fill="#50555b" text-anchor="middle">cada uma no seu endereço</text>
+  <g filter="url(#sombra)"><rect x="265" y="380" width="185" height="180" rx="16" fill="#ffffff"/></g>
+  <path d="M317,452 a20,20 0 0 1 10,-37 a28,28 0 0 1 52,-6 a22,22 0 0 1 36,22 a16,16 0 0 1 -6,21 z" fill="#fde3c8" stroke="#e07b22" stroke-width="2.5"/>
+  <text x="357" y="488" font-size="18" font-weight="700" fill="#0f4451" text-anchor="middle">Cloudflare</text>
+  <text x="357" y="510" font-size="14" fill="#50555b" text-anchor="middle">um túnel por aplicação,</text>
+  <text x="357" y="529" font-size="14" fill="#50555b" text-anchor="middle">cada uma no seu endereço</text>
 
   <!-- 3. Servidor em casa -->
   <rect x="485" y="115" width="590" height="625" rx="20" fill="#ffffff" stroke="#0f4451" stroke-width="2"/>
   <text x="510" y="148" font-size="18" font-weight="700" fill="#0f4451">Servidor em casa</text>
   <text x="680" y="148" font-size="15" fill="#50555b">Windows Server 2016 · Hyper-V</text>
-
   <rect x="505" y="165" width="550" height="555" rx="16" fill="#eef3f4" stroke="#0f4451" stroke-opacity="0.35" stroke-width="1.5"/>
   <text x="528" y="195" font-size="17" font-weight="700" fill="#0f4451">Máquina virtual Ubuntu Server</text>
-
   <rect x="525" y="212" width="510" height="490" rx="14" fill="#e3ecee" stroke="#0f4451" stroke-opacity="0.25" stroke-width="1.5"/>
   <text x="548" y="242" font-size="17" font-weight="700" fill="#0f4451">Docker</text>
   <text x="614" y="242" font-size="14" fill="#50555b">· 6 contêineres, administrados pelo Portainer</text>
 
-  <!-- Coluna esquerda: Portainer e bancos -->
+  <!-- Coluna esquerda: as 4 aplicações publicadas -->
   <g filter="url(#sombra)">
-    <rect x="545" y="262" width="215" height="125" rx="12" fill="#ffffff"/>
-    <rect x="545" y="412" width="215" height="125" rx="12" fill="#ffffff"/>
-    <rect x="545" y="562" width="215" height="125" rx="12" fill="#ffffff"/>
+    <rect x="545" y="262" width="215" height="95" rx="12" fill="#ffffff"/>
+    <rect x="545" y="372" width="215" height="95" rx="12" fill="#ffffff"/>
+    <rect x="545" y="482" width="215" height="95" rx="12" fill="#ffffff"/>
+    <rect x="545" y="592" width="215" height="95" rx="12" fill="#ffffff"/>
   </g>
-  <rect x="545" y="262" width="6" height="125" rx="3" fill="#0f4451"/>
-  <text x="565" y="300" font-size="19" font-weight="700" fill="#0f4451">Portainer</text>
-  <text x="565" y="325" font-size="14" fill="#50555b">Gestão dos contêineres</text>
-  <rect x="565" y="343" width="82" height="24" rx="12" fill="#fde3c8"/>
-  <text x="606" y="360" font-size="12" font-weight="600" fill="#b45f14" text-anchor="middle">via túnel</text>
+  <g fill="#0f4451">
+    <rect x="545" y="262" width="6" height="95" rx="3"/>
+    <rect x="545" y="372" width="6" height="95" rx="3"/>
+    <rect x="545" y="482" width="6" height="95" rx="3"/>
+    <rect x="545" y="592" width="6" height="95" rx="3"/>
+  </g>
+  <text x="565" y="295" font-size="19" font-weight="700" fill="#0f4451">Portainer</text>
+  <text x="565" y="317" font-size="14" fill="#50555b">Gestão dos contêineres</text>
+  <text x="565" y="405" font-size="19" font-weight="700" fill="#0f4451">n8n</text>
+  <text x="565" y="427" font-size="14" fill="#50555b">Automações agendadas</text>
+  <text x="565" y="515" font-size="19" font-weight="700" fill="#0f4451">Metabase</text>
+  <text x="565" y="537" font-size="14" fill="#50555b">Painéis e análises</text>
+  <text x="565" y="625" font-size="19" font-weight="700" fill="#0f4451">Nextcloud</text>
+  <text x="565" y="647" font-size="14" fill="#50555b">Nuvem privada</text>
+  <g font-size="12" font-weight="600" text-anchor="middle">
+    <rect x="565" y="328" width="82" height="22" rx="11" fill="#fde3c8"/><text x="606" y="344" fill="#b45f14">via túnel</text>
+    <rect x="565" y="438" width="82" height="22" rx="11" fill="#fde3c8"/><text x="606" y="454" fill="#b45f14">via túnel</text>
+    <rect x="565" y="548" width="82" height="22" rx="11" fill="#fde3c8"/><text x="606" y="564" fill="#b45f14">via túnel</text>
+    <rect x="565" y="658" width="82" height="22" rx="11" fill="#fde3c8"/><text x="606" y="674" fill="#b45f14">via túnel</text>
+  </g>
 
-  <rect x="545" y="412" width="6" height="125" rx="3" fill="#d5df2c"/>
-  <text x="565" y="452" font-size="19" font-weight="700" fill="#0f4451">MySQL</text>
-  <text x="565" y="477" font-size="14" fill="#50555b">Banco de dados</text>
-
-  <rect x="545" y="562" width="6" height="125" rx="3" fill="#d5df2c"/>
-  <text x="565" y="602" font-size="19" font-weight="700" fill="#0f4451">SQL Server</text>
-  <text x="565" y="627" font-size="14" fill="#50555b">Banco de dados</text>
-
-  <!-- Coluna direita: aplicações -->
+  <!-- Coluna direita: os bancos, ao lado de quem os usa -->
   <g filter="url(#sombra)">
-    <rect x="795" y="262" width="215" height="125" rx="12" fill="#ffffff"/>
-    <rect x="795" y="412" width="215" height="125" rx="12" fill="#ffffff"/>
-    <rect x="795" y="562" width="215" height="125" rx="12" fill="#ffffff"/>
+    <rect x="795" y="372" width="215" height="95" rx="12" fill="#ffffff"/>
+    <rect x="795" y="482" width="215" height="95" rx="12" fill="#ffffff"/>
   </g>
-  <rect x="795" y="262" width="6" height="125" rx="3" fill="#0f4451"/>
-  <text x="815" y="300" font-size="19" font-weight="700" fill="#0f4451">n8n</text>
-  <text x="815" y="325" font-size="14" fill="#50555b">Automações agendadas</text>
-  <rect x="815" y="343" width="82" height="24" rx="12" fill="#fde3c8"/>
-  <text x="856" y="360" font-size="12" font-weight="600" fill="#b45f14" text-anchor="middle">via túnel</text>
+  <rect x="795" y="372" width="6" height="95" rx="3" fill="#d5df2c"/>
+  <rect x="795" y="482" width="6" height="95" rx="3" fill="#d5df2c"/>
+  <text x="815" y="410" font-size="19" font-weight="700" fill="#0f4451">MySQL</text>
+  <text x="815" y="432" font-size="14" fill="#50555b">Métricas de Instagram</text>
+  <text x="815" y="520" font-size="19" font-weight="700" fill="#0f4451">SQL Server</text>
+  <text x="815" y="542" font-size="14" fill="#50555b">Histórico do SSI</text>
 
-  <rect x="795" y="412" width="6" height="125" rx="3" fill="#0f4451"/>
-  <text x="815" y="452" font-size="19" font-weight="700" fill="#0f4451">Metabase</text>
-  <text x="815" y="477" font-size="14" fill="#50555b">Painéis e análises</text>
-  <rect x="815" y="493" width="82" height="24" rx="12" fill="#fde3c8"/>
-  <text x="856" y="510" font-size="12" font-weight="600" fill="#b45f14" text-anchor="middle">via túnel</text>
+  <!-- Fluxos de dados internos -->
+  <line x1="762" y1="420" x2="791" y2="420" stroke="#0f4451" stroke-width="2.5" marker-end="url(#seta)"/>
+  <text x="777" y="410" font-size="12" font-weight="600" fill="#0f4451" text-anchor="middle">grava</text>
+  <line x1="793" y1="530" x2="764" y2="530" stroke="#0f4451" stroke-width="2.5" marker-end="url(#seta)"/>
+  <text x="777" y="520" font-size="12" font-weight="600" fill="#0f4451" text-anchor="middle">lê</text>
 
-  <rect x="795" y="562" width="6" height="125" rx="3" fill="#0f4451"/>
-  <text x="815" y="602" font-size="19" font-weight="700" fill="#0f4451">Nextcloud</text>
-  <text x="815" y="627" font-size="14" fill="#50555b">Nuvem privada</text>
-  <rect x="815" y="643" width="82" height="24" rx="12" fill="#fde3c8"/>
-  <text x="856" y="660" font-size="12" font-weight="600" fill="#b45f14" text-anchor="middle">via túnel</text>
-
-  <!-- Túneis: Cloudflare até as 4 aplicações publicadas, pelos corredores entre as caixas -->
-  <g fill="none" stroke="#e07b22" stroke-width="2" stroke-dasharray="6 5" stroke-linejoin="round" marker-end="url(#seta-tunel)">
-    <path d="M450,335 C505,335 505,324 541,324"/>
-    <path d="M450,360 C485,360 485,393 522,393 L777,393 L777,300 L791,300"/>
-    <path d="M450,410 C480,410 490,405 522,405 L781,405 L781,474 L791,474"/>
-    <path d="M450,440 C490,446 490,550 530,550 L777,550 L777,624 L791,624"/>
+  <!-- Túneis: Cloudflare até as 4 aplicações publicadas -->
+  <g fill="none" stroke="#e07b22" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#seta-tunel)">
+    <path d="M450,420 C500,420 495,309 541,309"/>
+    <path d="M450,450 C500,450 500,419 541,419"/>
+    <path d="M450,490 C500,490 500,529 541,529"/>
+    <path d="M450,520 C500,520 495,639 541,639"/>
   </g>
 
   <!-- 4. O que roda nele -->
-  <text x="1110" y="242" font-size="17" font-weight="700" fill="#0f4451">O que roda nele</text>
+  <text x="1110" y="358" font-size="17" font-weight="700" fill="#0f4451">O que roda nele</text>
 
-  <line x1="1012" y1="324" x2="1102" y2="324" stroke="#0f4451" stroke-width="2.5" marker-end="url(#seta)"/>
-  <g filter="url(#sombra)"><rect x="1105" y="262" width="260" height="125" rx="12" fill="#ffffff"/></g>
-  <text x="1125" y="296" font-size="16" font-weight="700" fill="#0f4451">Métricas diárias de Instagram</text>
-  <text x="1125" y="318" font-size="14" fill="#50555b">dos clientes de uma agência</text>
-  <rect x="1125" y="334" width="66" height="24" rx="12" fill="#e3ecee"/>
-  <text x="1158" y="351" font-size="12" font-weight="600" fill="#0f4451" text-anchor="middle">API Meta</text>
-  <text x="1199" y="351" font-size="13" fill="#50555b">→</text>
-  <rect x="1213" y="334" width="58" height="24" rx="12" fill="#e3ecee"/>
-  <text x="1242" y="351" font-size="12" font-weight="600" fill="#0f4451" text-anchor="middle">MySQL</text>
-  <text x="1279" y="351" font-size="13" fill="#50555b">→</text>
-  <rect x="1293" y="334" width="64" height="24" rx="12" fill="#e3ecee"/>
-  <text x="1325" y="351" font-size="12" font-weight="600" fill="#0f4451" text-anchor="middle">Power BI</text>
+  <line x1="1012" y1="420" x2="1102" y2="420" stroke="#0f4451" stroke-width="2.5" marker-end="url(#seta)"/>
+  <g filter="url(#sombra)"><rect x="1105" y="372" width="260" height="95" rx="12" fill="#ffffff"/></g>
+  <text x="1125" y="402" font-size="16" font-weight="700" fill="#0f4451">Métricas diárias de Instagram</text>
+  <text x="1125" y="424" font-size="14" fill="#50555b">o n8n coleta na API da Meta, grava</text>
+  <text x="1125" y="444" font-size="14" fill="#50555b">no MySQL e o Power BI lê</text>
 
-  <line x1="1012" y1="474" x2="1102" y2="474" stroke="#0f4451" stroke-width="2.5" marker-end="url(#seta)"/>
-  <g filter="url(#sombra)"><rect x="1105" y="412" width="260" height="125" rx="12" fill="#ffffff"/></g>
-  <text x="1125" y="452" font-size="16" font-weight="700" fill="#0f4451">Painel do meu SSI</text>
-  <text x="1125" y="474" font-size="14" fill="#50555b">do LinkedIn, coletado todo dia</text>
-  <text x="1125" y="494" font-size="14" fill="#50555b">por Python e Selenium</text>
+  <line x1="1012" y1="530" x2="1102" y2="530" stroke="#0f4451" stroke-width="2.5" marker-end="url(#seta)"/>
+  <g filter="url(#sombra)"><rect x="1105" y="482" width="260" height="95" rx="12" fill="#ffffff"/></g>
+  <text x="1125" y="512" font-size="16" font-weight="700" fill="#0f4451">Painel do meu SSI do LinkedIn</text>
+  <text x="1125" y="534" font-size="14" fill="#50555b">Python e Selenium gravam no</text>
+  <text x="1125" y="554" font-size="14" fill="#50555b">SQL Server; o Metabase lê</text>
 
-  <line x1="1012" y1="624" x2="1102" y2="624" stroke="#0f4451" stroke-width="2.5" marker-end="url(#seta)"/>
-  <g filter="url(#sombra)"><rect x="1105" y="562" width="260" height="125" rx="12" fill="#ffffff"/></g>
-  <text x="1125" y="602" font-size="16" font-weight="700" fill="#0f4451">Nuvem privada de arquivos</text>
-  <text x="1125" y="624" font-size="14" fill="#50555b">meu primeiro projeto</text>
-  <text x="1125" y="644" font-size="14" fill="#50555b">com Docker, em 2024</text>
+  <line x1="762" y1="640" x2="1102" y2="640" stroke="#0f4451" stroke-width="2.5" marker-end="url(#seta)"/>
+  <g filter="url(#sombra)"><rect x="1105" y="592" width="260" height="95" rx="12" fill="#ffffff"/></g>
+  <text x="1125" y="622" font-size="16" font-weight="700" fill="#0f4451">Nuvem privada de arquivos</text>
+  <text x="1125" y="644" font-size="14" fill="#50555b">meu primeiro projeto com</text>
+  <text x="1125" y="664" font-size="14" fill="#50555b">Docker, em 2024</text>
 
   <!-- Legenda -->
-  <rect x="40" y="690" width="16" height="16" rx="4" fill="#0f4451"/>
-  <text x="64" y="703" font-size="14" fill="#50555b">Aplicação</text>
-  <rect x="150" y="690" width="16" height="16" rx="4" fill="#d5df2c"/>
-  <text x="174" y="703" font-size="14" fill="#50555b">Banco de dados</text>
-  <path d="M40,733 L80,733" stroke="#e07b22" stroke-width="2" stroke-dasharray="6 5"/>
-  <text x="90" y="738" font-size="14" fill="#50555b">Túnel da Cloudflare</text>
+  <rect x="40" y="640" width="16" height="16" rx="4" fill="#0f4451"/>
+  <text x="64" y="653" font-size="14" fill="#50555b">Aplicação</text>
+  <rect x="150" y="640" width="16" height="16" rx="4" fill="#d5df2c"/>
+  <text x="174" y="653" font-size="14" fill="#50555b">Banco de dados</text>
+  <path d="M40,683 L80,683" stroke="#e07b22" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="90" y="688" font-size="14" fill="#50555b">Túnel da Cloudflare</text>
+  <line x1="40" y1="715" x2="76" y2="715" stroke="#0f4451" stroke-width="2.5" marker-end="url(#seta)"/>
+  <text x="90" y="720" font-size="14" fill="#50555b">Fluxo de dados</text>
 </svg>

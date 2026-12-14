@@ -39,7 +39,7 @@
   <ul class="chips chips--grande"><li>Windows Server</li><li>Hyper-V</li><li>Ubuntu Server</li><li>Docker</li><li>Portainer</li><li>n8n</li><li>MySQL</li><li>SQL Server</li><li>Metabase</li><li>Nextcloud</li><li>Cloudflare Tunnel</li></ul>
   
   
-  <section class="bloco"><h2>Arquitetura</h2><figure class="diagrama"><a href="../../img/servidor-proprio-docker/arquitetura.svg" target="_blank" rel="noopener"><img src="../../img/servidor-proprio-docker/arquitetura.svg" alt="Diagrama: o navegador acessa a Cloudflare, que leva por túneis próprios a quatro aplicações num servidor em casa (Windows Server com Hyper-V, máquina virtual Ubuntu e Docker com seis contêineres)."></a><figcaption>Do navegador ao contêiner: cada aplicação publicada tem seu túnel da Cloudflare. Os bancos de dados ficam sem túnel, e à direita está o que roda no servidor.</figcaption></figure></section>
+  <section class="bloco"><h2>Arquitetura</h2><figure class="diagrama"><a href="../../img/servidor-proprio-docker/arquitetura.svg" target="_blank" rel="noopener"><img src="../../img/servidor-proprio-docker/arquitetura.svg" alt="Diagrama: o navegador acessa a Cloudflare, que leva por túneis próprios a quatro aplicações num servidor em casa (Windows Server com Hyper-V, máquina virtual Ubuntu e Docker com seis contêineres)."></a><figcaption>Do navegador ao contêiner: cada aplicação publicada tem seu túnel da Cloudflare, e os bancos ficam sem túnel. O n8n grava as métricas de Instagram no MySQL, e o Metabase lê o histórico do SSI no SQL Server.</figcaption></figure></section>
   
   <section class="bloco texto"><h2>Por quê</h2>
 <p>Um lugar próprio para rodar automações, bancos e painéis o dia todo, e para aprender na prática a
@@ -55,7 +55,7 @@ infraestrutura que fica por trás dos projetos de dados.</p>
 <ul>
 <li>O <strong>pipeline diário de métricas de Instagram</strong> dos clientes de uma agência: o n8n coleta os dados
   pela Meta Graph API, grava em MySQL e alimenta um relatório no Power BI.</li>
-<li>O <a href="../painel-ssi-linkedin/">painel do meu SSI do LinkedIn</a> no Metabase.</li>
+<li>O <a href="../painel-ssi-linkedin/">painel do meu SSI do LinkedIn</a> no Metabase, que lê os dados gravados no SQL Server.</li>
 <li>Uma <strong>nuvem privada com Nextcloud</strong>, meu primeiro projeto com Docker (2024).</li>
 </ul></section>
   

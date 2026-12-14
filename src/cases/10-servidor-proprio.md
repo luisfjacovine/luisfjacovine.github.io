@@ -18,8 +18,9 @@ diagrama:
     Diagrama: o navegador acessa a Cloudflare, que leva por túneis próprios a quatro aplicações num
     servidor em casa (Windows Server com Hyper-V, máquina virtual Ubuntu e Docker com seis contêineres).
   legenda: >-
-    Do navegador ao contêiner: cada aplicação publicada tem seu túnel da Cloudflare. Os bancos de dados
-    ficam sem túnel, e à direita está o que roda no servidor.
+    Do navegador ao contêiner: cada aplicação publicada tem seu túnel da Cloudflare, e os bancos ficam
+    sem túnel. O n8n grava as métricas de Instagram no MySQL, e o Metabase lê o histórico do SSI no
+    SQL Server.
 ---
 
 ## Por quê
@@ -38,5 +39,5 @@ infraestrutura que fica por trás dos projetos de dados.
 
 - O **pipeline diário de métricas de Instagram** dos clientes de uma agência: o n8n coleta os dados
   pela Meta Graph API, grava em MySQL e alimenta um relatório no Power BI.
-- O [painel do meu SSI do LinkedIn](../painel-ssi-linkedin/) no Metabase.
+- O [painel do meu SSI do LinkedIn](../painel-ssi-linkedin/) no Metabase, que lê os dados gravados no SQL Server.
 - Uma **nuvem privada com Nextcloud**, meu primeiro projeto com Docker (2024).
