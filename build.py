@@ -168,6 +168,27 @@ def metricas(c: dict) -> str:
     return f'<section class="bloco"><h2>{titulo}</h2><div class="metricas">{"".join(cartoes)}</div>{nota}</section>'
 
 
+def grafico(c: dict) -> str:
+    g = c.get("grafico")
+    if not g:
+        return ""
+    barras = g["barras"]
+    maximo = max(b["valor"] for b in barras) or 1
+    total = sum(b["valor"] for b in barras)
+    linhas = []
+    for b in barras:
+        largura = round(100 * b["valor"] / maximo, 1)
+        pct = f"{100 * b['valor'] / total:.0f}%" if g.get("percentual") else ""
+        classe = " barra--destaque" if b.get("destaque") else ""
+        linhas.append(
+            f'<li class="barra{classe}"><span class="barra__rotulo">{esc(b["rotulo"])}</span>'
+            f'<span class="barra__trilho"><span class="barra__valor" style="width:{largura}%"></span></span>'
+            f'<span class="barra__numero">{esc(b["valor"])}{" · " + pct if pct else ""}</span></li>'
+        )
+    nota = f'<p class="nota">{esc(g["nota"])}</p>' if g.get("nota") else ""
+    return f'<section class="bloco"><h2>{esc(g["titulo"])}</h2><ul class="barras">{"".join(linhas)}</ul>{nota}</section>'
+
+
 def galeria(c: dict) -> str:
     figs = []
     for im in c["imagens"]:
@@ -215,6 +236,7 @@ def pagina_case(site: dict, c: dict, anterior: dict | None, proximo: dict | None
   {metricas(c)}
   {fluxo(c)}
   <section class="bloco texto">{c['corpo_html']}</section>
+  {grafico(c)}
   {galeria(c)}
   {''.join(nav)}
 </main>

@@ -137,7 +137,7 @@ h3 { font-size: 1.15rem; font-weight: 700; }
 }
 
 /* Métricas */
-.metricas { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.metricas { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
 .metrica { background: var(--superficie); border-radius: var(--raio); padding: 1.25rem; box-shadow: var(--sombra); }
 .metrica__nome { margin: 0; font-size: 0.85rem; font-weight: 600; color: var(--texto-2); text-transform: uppercase; letter-spacing: 0.05em; }
 .metrica__valor { display: flex; align-items: baseline; gap: 0.5rem; margin: 0.4rem 0; font-family: var(--titulo); color: var(--petroleo); }
@@ -171,4 +171,18 @@ h3 { font-size: 1.15rem; font-weight: 700; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .card, .botao { transition: none; }
+}
+
+/* Barras horizontais (ex.: origem dos contatos) */
+.barras { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; max-width: 46rem; }
+.barra { display: grid; grid-template-columns: minmax(9rem, 13rem) 1fr auto; align-items: center; gap: 0.8rem; font-size: 0.93rem; }
+.barra__rotulo { color: var(--texto); }
+.barra__trilho { height: 0.9rem; background: var(--petroleo-claro); border-radius: 999px; overflow: hidden; }
+.barra__valor { display: block; height: 100%; background: var(--petroleo); border-radius: 999px; }
+.barra--destaque .barra__valor { background: var(--acento); }
+.barra--destaque .barra__rotulo { font-weight: 600; }
+.barra__numero { font-weight: 600; color: var(--petroleo); min-width: 4.5rem; text-align: right; }
+@media (max-width: 560px) {
+  .barra { grid-template-columns: 1fr auto; }
+  .barra__trilho { grid-column: 1 / -1; order: 3; }
 }
