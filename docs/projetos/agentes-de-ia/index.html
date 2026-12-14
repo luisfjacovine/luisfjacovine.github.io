@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agentes de IA com papéis e permissões · Luís F. Jacovine</title>
-<meta name="description" content="Bases de conhecimento em Obsidian operadas por agentes de IA, cada um com seu papel e seu limite de escrita: na minha rotina de trabalho e no dia a dia de uma agência de social media.">
+<title>Agentes de IA dentro de uma agência de social media · Luís F. Jacovine</title>
+<meta name="description" content="Uma base de conhecimento única e um time de agentes de IA com nome, persona e papel definido, que apoiam a equipe de uma agência sem misturar a voz dos clientes. A aprovação continua humana.">
 <link rel="canonical" href="https://luisfjacovine.github.io/projetos/agentes-de-ia/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Agentes de IA com papéis e permissões · Luís F. Jacovine">
-<meta property="og:description" content="Bases de conhecimento em Obsidian operadas por agentes de IA, cada um com seu papel e seu limite de escrita: na minha rotina de trabalho e no dia a dia de uma agência de social media.">
+<meta property="og:title" content="Agentes de IA dentro de uma agência de social media · Luís F. Jacovine">
+<meta property="og:description" content="Uma base de conhecimento única e um time de agentes de IA com nome, persona e papel definido, que apoiam a equipe de uma agência sem misturar a voz dos clientes. A aprovação continua humana.">
 <meta property="og:url" content="https://luisfjacovine.github.io/projetos/agentes-de-ia/">
 <meta property="og:locale" content="pt_BR">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
@@ -33,44 +33,47 @@
 <main id="conteudo" class="largura case">
   <a class="voltar" href="../../#projetos">← Todos os projetos</a>
   <p class="case__frente">IA</p>
-  <h1>Agentes de IA com papéis e permissões</h1>
-  <p class="case__lead">Bases de conhecimento em Obsidian operadas por agentes de IA, cada um com seu papel e seu limite de escrita: na minha rotina de trabalho e no dia a dia de uma agência de social media.</p>
-  <ul class="case__meta"><li>Projeto autoral e Intuitiva BI</li><li>2026</li></ul>
-  <ul class="chips chips--grande"><li>Agentes de IA</li><li>LLMs</li><li>Obsidian</li><li>Markdown</li><li>n8n</li><li>Docker</li><li>Telegram</li></ul>
+  <h1>Agentes de IA dentro de uma agência de social media</h1>
+  <p class="case__lead">Uma base de conhecimento única e um time de agentes de IA com nome, persona e papel definido, que apoiam a equipe de uma agência sem misturar a voz dos clientes. A aprovação continua humana.</p>
+  <ul class="case__meta"><li>Intuitiva BI · projeto com uma agência</li><li>2026</li></ul>
+  <ul class="chips chips--grande"><li>Agentes de IA</li><li>LLMs</li><li>Obsidian</li><li>Python</li><li>React</li><li>Next.js</li><li>Docker</li><li>Linux</li><li>Telegram</li><li>Whisper</li><li>API do ClickUp</li><li>Git</li></ul>
   
   
-  <section class="bloco"><h2>Como os agentes trabalham</h2><ol class="fluxo"><li><strong>Entrada</strong><span>Ideias, pedidos e documentos chegam por uma caixa de entrada ou pelo Telegram.</span></li><li><strong>Base de conhecimento</strong><span>Notas em Markdown com regras escritas para os agentes, uma pasta por projeto ou cliente.</span></li><li><strong>Agentes com papéis</strong><span>Cada agente lê o que precisa e só escreve onde o papel permite.</span></li><li><strong>Revisão humana</strong><span>Aprovar, publicar e falar com o cliente continuam com as pessoas.</span></li></ol></section>
+  <section class="bloco"><h2>Como funciona</h2><ol class="fluxo"><li><strong>Ideias e pedidos</strong><span>Chegam pelo Telegram, com áudio transcrito no próprio servidor.</span></li><li><strong>Base de conhecimento</strong><span>Manuais da agência e uma pasta por cliente, sincronizadas por Git com o Obsidian da equipe.</span></li><li><strong>Agentes com papéis</strong><span>Cada agente carrega só a pasta do cliente em que está trabalhando.</span></li><li><strong>ClickUp</strong><span>Conector próprio, com escrita limitada por papel e sem apagar nem mover nada.</span></li><li><strong>Aprovação humana</strong><span>Aprovar, programar, publicar e falar com o cliente continuam com as pessoas.</span></li></ol></section>
   <section class="bloco texto"><h2>O problema</h2>
-<p>Numa agência de social media, a IA que escrevia a primeira versão da copy dos posts <strong>misturava
-informações e padrões de clientes diferentes</strong>. Na minha própria rotina, projetos, clientes e ideias
-ficavam espalhados em muitas pastas, sem um lugar em que um agente pudesse se orientar sem abrir tudo.</p>
-<h2>O que eu fiz</h2>
-<h3>Base de conhecimento pessoal (projeto autoral)</h3>
+<p>Uma agência de social media queria usar IA para escrever a primeira versão da copy dos posts. Mesmo
+com as conversas separadas por cliente, <strong>a IA misturava informações e padrões de clientes
+diferentes</strong>. O conhecimento estava espalhado entre ClickUp, Drive, WhatsApp, formulários, Figma e
+PDFs, e cada sessão de IA precisava reaprender o cliente. O maior risco era padronizar as vozes,
+quando o diferencial da agência é o post parecer escrito pela própria pessoa.</p>
+<h2>Princípios</h2>
 <ul>
-<li>Base em <strong>Obsidian</strong> que mapeia as pastas de origem sem mexer nelas: uma nota por área, projeto e
-  cliente, e um arquivo de regras que todo agente lê antes de trabalhar.</li>
-<li><strong>Agentes com papéis definidos</strong>: arquivista, analista de BI e um departamento de marketing com
-  editor, curadora, redator, revisor e designer.</li>
-<li><strong>Permissões por papel</strong>: cada agente só escreve na sua parte da base; as pastas de origem ficam
-  só leitura e os arquivos sensíveis são bloqueados.</li>
-<li>O marketing vai <strong>da pauta ao post revisado</strong>. Aprovar e publicar continuam comigo.</li>
-<li><strong>n8n próprio em Docker</strong>, exposto por Cloudflare Tunnel, para as automações agendadas.</li>
+<li><strong>A voz de cada cliente fica isolada:</strong> o agente carrega só a pasta daquele cliente.</li>
+<li><strong>Nada inventado:</strong> o que falta vira pergunta para a equipe.</li>
+<li><strong>Os agentes apoiam o time, não o substituem:</strong> nenhum agente publica, programa post ou fala com
+  cliente, e as sócias aprovam tudo.</li>
 </ul>
-<h3>Agentes para uma agência de social media (Intuitiva BI)</h3>
+<h2>O que eu fiz</h2>
 <ul>
-<li><strong>Base única</strong> com os manuais da agência e uma pasta por cliente, para a voz de cada cliente ficar
-  isolada e a IA não misturar informações.</li>
-<li>Agentes de <strong>arquivista, estrategista de conteúdo, copywriter e revisor</strong>, no servidor da agência,
-  que apoiam a equipe sem substituí-la: aprovar, programar, publicar e falar com o cliente continuam
-  humanos.</li>
-<li><strong>App web</strong> em que a equipe define a persona de cada agente e marca, na esteira de processos, onde
-  cabe automação.</li>
-<li><strong>Recepcionista no Telegram</strong> que anota as ideias da equipe, com transcrição de áudio local, e um
-  <strong>conector próprio com o ClickUp</strong>, com escrita limitada por papel.</li>
-</ul></section>
+<li><strong>Base de conhecimento em Obsidian</strong> com os quatro manuais da agência convertidos em notas, uma
+  pasta por cliente e a cliente piloto com 150 posts publicados importados do ClickUp. Ela fica
+  sincronizada por Git entre o servidor da agência e o Obsidian da equipe.</li>
+<li><strong>Agentes com papéis definidos:</strong> arquivista e estrategista de conteúdo em uso; copywriter e
+  revisor em teste. As personas foram escolhidas pelas sócias.</li>
+<li><strong>App da equipe:</strong> um escritório visual em que as sócias desenham a persona de cada agente (nome,
+  jeito de falar, bonequinho em pixel e modelo de IA) e marcam, na esteira de processos, onde cabe
+  automação. As etapas "sempre humanas" (aprovar, programar, publicar e falar com o cliente) não
+  podem ser automatizadas.</li>
+<li><strong>Recepcionista no Telegram</strong>, com modelos gratuitos: só anota as ideias da equipe na caixa de
+  entrada. O áudio é transcrito pelo Whisper no próprio servidor, sem sair dele.</li>
+<li><strong>Conector próprio do ClickUp:</strong> escrita só por papel (pauta, copy, comentário e status até "em
+  revisão interna"), sem apagar nem mover tarefas.</li>
+</ul>
+<p>A arquitetura nasceu da minha <a href="../super-cerebro/">base de conhecimento pessoal</a>, adaptada para
+vários clientes.</p></section>
   
-  
-  <nav class="navcase" aria-label="Outros projetos"><a href="../../projetos/indicadores-rh/">← Indicadores de RH para uma empresa de engenharia</a><a class="navcase__prox" href="../../projetos/precos-erp-autopecas/">Atualização automática de preços num ERP de autopeças →</a></nav>
+  <section class="bloco"><h2>Telas</h2><div class="galeria"><figure><a href="../../img/agentes-agencia/escritorio.webp" target="_blank" rel="noopener"><img src="../../img/agentes-agencia/escritorio.webp" alt="O app da equipe: cada agente tem nome, persona, papel e ferramentas, e as vagas abertas mostram onde ainda não há agente. Nomes da agência e das pessoas ocultos." loading="lazy"></a><figcaption>O app da equipe: cada agente tem nome, persona, papel e ferramentas, e as vagas abertas mostram onde ainda não há agente. Nomes da agência e das pessoas ocultos.</figcaption></figure><figure><a href="../../img/agentes-agencia/mapa-base.webp" target="_blank" rel="noopener"><img src="../../img/agentes-agencia/mapa-base.webp" alt="Mapa da base de conhecimento, gerado a partir dos links entre as notas: os posts publicados da cliente piloto ligados ao perfil e à voz dela, e os manuais e os agentes no outro núcleo." loading="lazy"></a><figcaption>Mapa da base de conhecimento, gerado a partir dos links entre as notas: os posts publicados da cliente piloto ligados ao perfil e à voz dela, e os manuais e os agentes no outro núcleo.</figcaption></figure></div></section>
+  <nav class="navcase" aria-label="Outros projetos"><a href="../../projetos/indicadores-rh/">← Indicadores de RH para uma empresa de engenharia</a><a class="navcase__prox" href="../../projetos/super-cerebro/">Super Cérebro: minha base de conhecimento operada por agentes de IA →</a></nav>
 </main>
 
 <footer class="rodape" id="contato">
