@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+desktop.ini
+# nada de material bruto no repositório
+_privado/
+prints-brutos/
+*.pbix
+*.pdf
+.env

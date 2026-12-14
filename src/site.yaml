@@ -1,0 +1,67 @@
+nome: Luís Fernando Jacovine Lopes
+nome_curto: Luís F. Jacovine
+titulo: Analista de BI e Dados
+url: https://luisfjacovine.github.io
+local: Viçosa – MG
+disponibilidade: Aberto a novas oportunidades
+descricao: >-
+  Portfólio de Luís Fernando Jacovine Lopes, analista de BI e dados: Power BI, SQL, Python,
+  engenharia de dados, automação e IA aplicada.
+chamada: >-
+  Transformo dados espalhados em ERPs, planilhas e sistemas em indicadores confiáveis,
+  e automatizo o caminho até eles: da conversa com quem decide ao número em produção.
+intro_projetos: >-
+  Uma seleção de projetos de BI, engenharia de dados, automação e IA. Nomes de clientes
+  e empregadores foram omitidos, e as telas de dashboards estão com os valores ocultos.
+chamada_contato: >-
+  Estou aberto a vagas de dados e BI. Se o seu time precisa de alguém que leve o dado
+  do sistema de origem até a decisão, me chame.
+
+contatos:
+  - texto: LinkedIn
+    url: ""          # pendente: link do perfil
+    estilo: primario
+  - texto: GitHub
+    url: https://github.com/luisfjacovine
+    estilo: secundario
+
+pilares:
+  - titulo: BI e modelagem
+    texto: Power BI com DAX, Power Query, PBIP e RLS sobre modelos estrela. Dashboards executivos e operacionais com números conferidos na origem.
+  - titulo: Engenharia de dados
+    texto: Pipelines ETL/ELT em SQL, Python e Pentaho, com camadas Stage e tratada, integrando ERPs, GLPI e APIs num modelo único.
+  - titulo: Automação
+    texto: Python, n8n, Power Automate e Selenium para tirar o trabalho manual da rotina, com agendamento, alertas de falha e histórico das execuções.
+  - titulo: IA aplicada
+    texto: Agentes de IA com papéis e permissões definidos, que apoiam a equipe sem tirar dela as decisões, a aprovação e o contato com o cliente.
+
+stack:
+  - grupo: SQL e bancos
+    itens: [SQL avançado, CTEs, Window Functions, Stored Procedures, SQL Server, MySQL, Modelagem dimensional]
+  - grupo: BI e visualização
+    itens: [Power BI, DAX, Power Query, PBIP, RLS, Metabase, Looker Studio]
+  - grupo: ETL e pipelines
+    itens: [Pentaho Data Integration, SSIS, n8n, Microsoft Fabric, Python (Pandas, SQLAlchemy)]
+  - grupo: Automação e integrações
+    itens: [Power Automate, SharePoint, Selenium, Web scraping, APIs REST, Meta Graph API, WhatsApp Business API, PowerShell]
+  - grupo: Desenvolvimento
+    itens: [Python, Jupyter, Excel (VBA), HTML, CSS, JavaScript, TypeScript, React, Next.js, Git]
+  - grupo: Infraestrutura
+    itens: [Docker, Portainer, Linux (Ubuntu Server), Windows Server, Hyper-V, Cloudflare Pages, Workers e Tunnel]
+  - grupo: ERPs e sistemas
+    itens: [TOTVS RM, SIGE Cloud, GLPI]
+  - grupo: Estudando agora
+    itens: [dbt, Apache Airflow, PySpark, Databricks, Lakehouse]
+
+sobre:
+  - >-
+    Sou analista de BI e dados há mais de 6 anos. Trabalho com Power BI, SQL e Python, e com
+    pipelines que juntam fontes diferentes (ERPs, GLPI e APIs) num modelo único e confiável.
+  - >-
+    Gosto de começar pelo problema: converso com quem decide, traduzo a necessidade em
+    indicadores e acompanho até o número estar em produção, conferido e atualizando sozinho.
+    A vivência na rotina administrativa e financeira (cobrança, estoque, plano de contas, DRE
+    e fluxo de caixa) me ajuda a falar a língua do negócio.
+  - >-
+    Desde 2024 tenho a Intuitiva BI, minha consultoria de dados. Sou bacharel em
+    Cooperativismo pela Universidade Federal de Viçosa (UFV).

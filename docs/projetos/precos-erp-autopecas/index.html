@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atualização automática de preços num ERP de autopeças · Luís F. Jacovine</title>
+<meta name="description" content="A cada nota fiscal de compra lançada no ERP, as tabelas de preço (cotação, parcelado e à vista) se atualizam sozinhas: metade do tempo e 6 meses sem erros.">
+<link rel="canonical" href="https://luisfjacovine.github.io/projetos/precos-erp-autopecas/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Atualização automática de preços num ERP de autopeças · Luís F. Jacovine">
+<meta property="og:description" content="A cada nota fiscal de compra lançada no ERP, as tabelas de preço (cotação, parcelado e à vista) se atualizam sozinhas: metade do tempo e 6 meses sem erros.">
+<meta property="og:url" content="https://luisfjacovine.github.io/projetos/precos-erp-autopecas/">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="largura topo__linha">
+    <a class="marca" href="../../">Luís F. Jacovine</a>
+    <nav class="menu" aria-label="Principal">
+      <a href="../../#projetos">Projetos</a>
+      <a href="../../#stack">Stack</a>
+      <a href="../../#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo" class="largura case">
+  <a class="voltar" href="../../#projetos">← Todos os projetos</a>
+  <p class="case__frente">Automação</p>
+  <h1>Atualização automática de preços num ERP de autopeças</h1>
+  <p class="case__lead">A cada nota fiscal de compra lançada no ERP, as tabelas de preço (cotação, parcelado e à vista) se atualizam sozinhas: metade do tempo e 6 meses sem erros.</p>
+  <ul class="case__meta"><li>Projeto freelance</li></ul>
+  <ul class="chips chips--grande"><li>Python</li><li>Selenium</li><li>SQL</li><li>API REST</li><li>Pentaho</li></ul>
+  
+  <section class="bloco"><h2>Resultados</h2><div class="metricas"><div class="metrica"><p class="metrica__nome">Tempo da atualização</p><p class="metrica__valor"><span class="metrica__depois">−50%</span></p></div><div class="metrica"><p class="metrica__nome">Operação sem erros</p><p class="metrica__valor"><span class="metrica__depois">6 meses</span></p></div><div class="metrica"><p class="metrica__nome">Primeira versão pronta em</p><p class="metrica__valor"><span class="metrica__depois">&lt; 8 h</span></p></div></div></section>
+  <section class="bloco"><h2>Como funciona</h2><ol class="fluxo"><li><strong>Nota fiscal de compra</strong><span>Lançada no ERP, muda o custo dos itens.</span></li><li><strong>API do ERP</strong><span>Extração para um banco SQL local.</span></li><li><strong>Recálculo</strong><span>Só dos itens que mudaram.</span></li><li><strong>Selenium</strong><span>Baixa e sobe a tabela de preços no ERP.</span></li></ol></section>
+  <section class="bloco texto"><h2>O problema</h2>
+<p>Cada compra mudava o custo dos itens, e as tabelas de preço (cotação, parcelado e à vista) precisavam
+ser refeitas no ERP.</p>
+<h2>O que eu fiz</h2>
+<ul>
+<li>Extração dos dados pela <strong>API do ERP</strong> para um <strong>banco SQL local</strong>.</li>
+<li><strong>Recálculo dos preços só dos itens que mudaram</strong>.</li>
+<li>Download e upload da tabela de preços no ERP com <strong>Selenium</strong>.</li>
+<li>A primeira versão ficou pronta em menos de 8 horas; depois <strong>migrei a rotina para o Pentaho</strong>.</li>
+</ul>
+<h2>Resultado</h2>
+<p>O tempo da atualização de preços caiu 50%, e a rotina operou 6 meses sem erros.</p></section>
+  
+  <nav class="navcase" aria-label="Outros projetos"><a href="../../projetos/agentes-de-ia/">← Agentes de IA com papéis e permissões</a><a class="navcase__prox" href="../../projetos/seo-empresa-engenharia/">SEO que mais que dobrou os cliques de uma empresa de engenharia →</a></nav>
+</main>
+
+<footer class="rodape" id="contato">
+  <div class="largura">
+    <h2>Vamos conversar?</h2>
+    <p>Estou aberto a vagas de dados e BI. Se o seu time precisa de alguém que leve o dado do sistema de origem até a decisão, me chame.</p>
+    <div class="botoes"><a class="botao botao--secundario" href="https://github.com/luisfjacovine" target="_blank" rel="noopener">GitHub</a></div>
+    <p class="rodape__nota">© 2026 Luís Fernando Jacovine Lopes · Viçosa – MG</p>
+  </div>
+</footer>
+<script src="../../assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rádio Sonzera: todo mundo ouvindo a mesma música no mesmo segundo · Luís F. Jacovine</title>
+<meta name="description" content="Rádio online sincronizada para uma playlist colaborativa, publicada no Cloudflare Pages, com contador de ouvintes num Worker e a playlist atualizada por script Python.">
+<link rel="canonical" href="https://luisfjacovine.github.io/projetos/radio-sonzera/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rádio Sonzera: todo mundo ouvindo a mesma música no mesmo segundo · Luís F. Jacovine">
+<meta property="og:description" content="Rádio online sincronizada para uma playlist colaborativa, publicada no Cloudflare Pages, com contador de ouvintes num Worker e a playlist atualizada por script Python.">
+<meta property="og:url" content="https://luisfjacovine.github.io/projetos/radio-sonzera/">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="largura topo__linha">
+    <a class="marca" href="../../">Luís F. Jacovine</a>
+    <nav class="menu" aria-label="Principal">
+      <a href="../../#projetos">Projetos</a>
+      <a href="../../#stack">Stack</a>
+      <a href="../../#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo" class="largura case">
+  <a class="voltar" href="../../#projetos">← Todos os projetos</a>
+  <p class="case__frente">Web</p>
+  <h1>Rádio Sonzera: todo mundo ouvindo a mesma música no mesmo segundo</h1>
+  <p class="case__lead">Rádio online sincronizada para uma playlist colaborativa, publicada no Cloudflare Pages, com contador de ouvintes num Worker e a playlist atualizada por script Python.</p>
+  <ul class="case__meta"><li>Projeto autoral</li></ul>
+  <ul class="chips chips--grande"><li>JavaScript</li><li>Python</li><li>Cloudflare Pages</li><li>Cloudflare Workers</li></ul>
+  <div class="botoes"><a class="botao botao--primario" href="https://radio-sonzera.pages.dev/" target="_blank" rel="noopener">Ouvir a rádio</a></div>
+  
+  <section class="bloco"><h2>Como funciona</h2><ol class="fluxo"><li><strong>Playlist colaborativa</strong><span>Exportada da plataforma de streaming.</span></li><li><strong>Script Python</strong><span>Atualiza a lista de músicas da rádio.</span></li><li><strong>Cloudflare Pages</strong><span>Site estático com o player sincronizado.</span></li><li><strong>Cloudflare Worker</strong><span>Contador de ouvintes em tempo real.</span></li></ol></section>
+  <section class="bloco texto"><h2>A ideia</h2>
+<p>Transformar uma playlist colaborativa numa rádio de verdade: quem entra escuta a mesma música, no
+mesmo segundo, que todo mundo que já está ouvindo.</p>
+<h2>O que eu fiz</h2>
+<ul>
+<li>Site estático no <strong>Cloudflare Pages</strong> com o player sincronizado.</li>
+<li><strong>Contador de ouvintes</strong> num <strong>Cloudflare Worker</strong>.</li>
+<li>Atualização da playlist por <strong>script em Python</strong>: exporto a playlist, rodo o script e publico.</li>
+</ul></section>
+  <section class="bloco"><h2>Telas</h2><div class="galeria"><figure><a href="../../img/radio-sonzera/radio.webp" target="_blank" rel="noopener"><img src="../../img/radio-sonzera/radio.webp" alt="A rádio no ar, com a música atual, o contador de ouvintes e as últimas tocadas." loading="lazy"></a><figcaption>A rádio no ar, com a música atual, o contador de ouvintes e as últimas tocadas.</figcaption></figure></div></section>
+  <nav class="navcase" aria-label="Outros projetos"><a href="../../projetos/servidor-proprio-docker/">← Servidor próprio com Docker e Cloudflare Tunnel</a></nav>
+</main>
+
+<footer class="rodape" id="contato">
+  <div class="largura">
+    <h2>Vamos conversar?</h2>
+    <p>Estou aberto a vagas de dados e BI. Se o seu time precisa de alguém que leve o dado do sistema de origem até a decisão, me chame.</p>
+    <div class="botoes"><a class="botao botao--secundario" href="https://github.com/luisfjacovine" target="_blank" rel="noopener">GitHub</a></div>
+    <p class="rodape__nota">© 2026 Luís Fernando Jacovine Lopes · Viçosa – MG</p>
+  </div>
+</footer>
+<script src="../../assets/app.js" defer></script>
+</body>
+</html>

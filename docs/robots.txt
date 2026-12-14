@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://luisfjacovine.github.io/sitemap.xml

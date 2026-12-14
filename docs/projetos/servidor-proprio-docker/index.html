@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servidor próprio com Docker e Cloudflare Tunnel · Luís F. Jacovine</title>
+<meta name="description" content="Servidor em casa com Windows Server e uma VM Ubuntu no Hyper-V, rodando n8n, bancos de dados, Metabase e Nextcloud em Docker, cada aplicação exposta por um Cloudflare Tunnel próprio.">
+<link rel="canonical" href="https://luisfjacovine.github.io/projetos/servidor-proprio-docker/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Servidor próprio com Docker e Cloudflare Tunnel · Luís F. Jacovine">
+<meta property="og:description" content="Servidor em casa com Windows Server e uma VM Ubuntu no Hyper-V, rodando n8n, bancos de dados, Metabase e Nextcloud em Docker, cada aplicação exposta por um Cloudflare Tunnel próprio.">
+<meta property="og:url" content="https://luisfjacovine.github.io/projetos/servidor-proprio-docker/">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="largura topo__linha">
+    <a class="marca" href="../../">Luís F. Jacovine</a>
+    <nav class="menu" aria-label="Principal">
+      <a href="../../#projetos">Projetos</a>
+      <a href="../../#stack">Stack</a>
+      <a href="../../#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo" class="largura case">
+  <a class="voltar" href="../../#projetos">← Todos os projetos</a>
+  <p class="case__frente">Infra</p>
+  <h1>Servidor próprio com Docker e Cloudflare Tunnel</h1>
+  <p class="case__lead">Servidor em casa com Windows Server e uma VM Ubuntu no Hyper-V, rodando n8n, bancos de dados, Metabase e Nextcloud em Docker, cada aplicação exposta por um Cloudflare Tunnel próprio.</p>
+  <ul class="case__meta"><li>Intuitiva BI</li><li>desde 2024</li></ul>
+  <ul class="chips chips--grande"><li>Windows Server</li><li>Hyper-V</li><li>Ubuntu Server</li><li>Docker</li><li>Portainer</li><li>n8n</li><li>MySQL</li><li>SQL Server</li><li>Metabase</li><li>Nextcloud</li><li>Cloudflare Tunnel</li></ul>
+  
+  
+  <section class="bloco"><h2>Arquitetura</h2><ol class="fluxo"><li><strong>Windows Server 2016</strong><span>Host físico com Hyper-V.</span></li><li><strong>VM Ubuntu Server</strong><span>Docker, administrado pelo Portainer.</span></li><li><strong>Contêineres</strong><span>n8n, MySQL, SQL Server, Metabase e Nextcloud.</span></li><li><strong>Cloudflare Tunnel</strong><span>Um túnel por aplicação para o acesso externo.</span></li></ol></section>
+  <section class="bloco texto"><h2>Por quê</h2>
+<p>Um lugar próprio para rodar automações, bancos e painéis o dia todo, e para aprender na prática a
+infraestrutura que fica por trás dos projetos de dados.</p>
+<h2>O que eu fiz</h2>
+<ul>
+<li>Host com <strong>Windows Server 2016</strong> e uma <strong>VM Ubuntu Server</strong> no Hyper-V.</li>
+<li>Aplicações em <strong>contêineres Docker</strong>, administradas pelo <strong>Portainer</strong>: n8n, MySQL, SQL Server,
+  Metabase e Nextcloud.</li>
+<li>Cada aplicação sai para a internet por um <strong>Cloudflare Tunnel</strong> próprio.</li>
+</ul>
+<h2>O que roda nele</h2>
+<ul>
+<li>O <strong>pipeline diário de métricas de Instagram</strong> dos clientes de uma agência: o n8n coleta os dados
+  pela Meta Graph API, grava em MySQL e alimenta um relatório no Power BI.</li>
+<li>O <a href="../painel-ssi-linkedin/">painel do meu SSI do LinkedIn</a> no Metabase.</li>
+<li>Uma <strong>nuvem privada com Nextcloud</strong>, meu primeiro projeto com Docker (2024).</li>
+</ul></section>
+  
+  <nav class="navcase" aria-label="Outros projetos"><a href="../../projetos/central-copa-draft/">← Central da Copa Draft: o campeonato com robô próprio</a><a class="navcase__prox" href="../../projetos/radio-sonzera/">Rádio Sonzera: todo mundo ouvindo a mesma música no mesmo segundo →</a></nav>
+</main>
+
+<footer class="rodape" id="contato">
+  <div class="largura">
+    <h2>Vamos conversar?</h2>
+    <p>Estou aberto a vagas de dados e BI. Se o seu time precisa de alguém que leve o dado do sistema de origem até a decisão, me chame.</p>
+    <div class="botoes"><a class="botao botao--secundario" href="https://github.com/luisfjacovine" target="_blank" rel="noopener">GitHub</a></div>
+    <p class="rodape__nota">© 2026 Luís Fernando Jacovine Lopes · Viçosa – MG</p>
+  </div>
+</footer>
+<script src="../../assets/app.js" defer></script>
+</body>
+</html>

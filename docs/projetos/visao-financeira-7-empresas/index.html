@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visão financeira única para 7 empresas e 5 ERPs · Luís F. Jacovine</title>
+<meta name="description" content="Projeto de dados de ponta a ponta para um grupo com 7 CNPJs e 5 ERPs diferentes: plano de contas unificado, pipeline em camadas e Power BI com DRE, fluxo de caixa e vendas.">
+<link rel="canonical" href="https://luisfjacovine.github.io/projetos/visao-financeira-7-empresas/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Visão financeira única para 7 empresas e 5 ERPs · Luís F. Jacovine">
+<meta property="og:description" content="Projeto de dados de ponta a ponta para um grupo com 7 CNPJs e 5 ERPs diferentes: plano de contas unificado, pipeline em camadas e Power BI com DRE, fluxo de caixa e vendas.">
+<meta property="og:url" content="https://luisfjacovine.github.io/projetos/visao-financeira-7-empresas/">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="largura topo__linha">
+    <a class="marca" href="../../">Luís F. Jacovine</a>
+    <nav class="menu" aria-label="Principal">
+      <a href="../../#projetos">Projetos</a>
+      <a href="../../#stack">Stack</a>
+      <a href="../../#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo" class="largura case">
+  <a class="voltar" href="../../#projetos">← Todos os projetos</a>
+  <p class="case__frente">BI</p>
+  <h1>Visão financeira única para 7 empresas e 5 ERPs</h1>
+  <p class="case__lead">Projeto de dados de ponta a ponta para um grupo com 7 CNPJs e 5 ERPs diferentes: plano de contas unificado, pipeline em camadas e Power BI com DRE, fluxo de caixa e vendas.</p>
+  <ul class="case__meta"><li>Consultoria de BI</li></ul>
+  <ul class="chips chips--grande"><li>Power BI</li><li>DAX</li><li>SQL</li><li>Python</li><li>Pentaho</li><li>PowerShell</li></ul>
+  
+  
+  <section class="bloco"><h2>Arquitetura do pipeline</h2><ol class="fluxo"><li><strong>5 ERPs on-premise</strong><span>7 empresas, cada uma com seu sistema e seus cadastros.</span></li><li><strong>Stage (Bronze)</strong><span>Extração completa e cargas incrementais, sem impacto nos sistemas.</span></li><li><strong>Camada tratada (Silver)</strong><span>SQL e Python padronizam cada fonte num modelo dimensional único.</span></li><li><strong>Orquestração</strong><span>Pentaho agenda; PowerShell confere a atualização do Power BI pela API, com retentativa e alerta.</span></li><li><strong>Power BI</strong><span>DRE, Fluxo de Caixa, RFV, Comodatos e Vendas, com comparação entre unidades.</span></li></ol></section>
+  <section class="bloco texto"><h2>O problema</h2>
+<p>Cada uma das 7 empresas do grupo rodava num ERP diferente (5 sistemas on-premise), com cadastros e
+plano de contas próprios. Os dados não batiam entre as unidades, e a visão gerencial dependia de
+relatórios montados à mão.</p>
+<h2>O que eu fiz</h2>
+<ul>
+<li>Estruturei com a diretoria um <strong>plano de contas unificado</strong>, para que a análise financeira tivesse o
+  mesmo significado em todas as unidades.</li>
+<li>Montei a <strong>camada Stage (Bronze)</strong>, com extração completa e cargas incrementais automatizadas, sem
+  impacto nos sistemas operacionais.</li>
+<li>Desenvolvi o tratamento e a padronização de cada fonte em <strong>SQL e Python (camada Silver)</strong>,
+  consolidando schemas diferentes num modelo dimensional único.</li>
+<li>Orquestrei o pipeline no <strong>Pentaho Data Integration</strong>, com scripts em PowerShell que validam a
+  atualização do Power BI pela API, tentam de novo quando falha e avisam por e-mail.</li>
+</ul>
+<h2>Resultado</h2>
+<p>Cinco páginas no Power BI (DRE, Fluxo de Caixa, RFV, Comodatos e Vendas), com drill-down comparativo
+entre as unidades. Os relatórios manuais deixaram de existir e a gestão passou a decidir com dados
+atualizados em tempo quase real.</p></section>
+  
+  <nav class="navcase" aria-label="Outros projetos"><span></span><a class="navcase__prox" href="../../projetos/metricas-confiabilidade/">Métricas de confiabilidade que medem certo →</a></nav>
+</main>
+
+<footer class="rodape" id="contato">
+  <div class="largura">
+    <h2>Vamos conversar?</h2>
+    <p>Estou aberto a vagas de dados e BI. Se o seu time precisa de alguém que leve o dado do sistema de origem até a decisão, me chame.</p>
+    <div class="botoes"><a class="botao botao--secundario" href="https://github.com/luisfjacovine" target="_blank" rel="noopener">GitHub</a></div>
+    <p class="rodape__nota">© 2026 Luís Fernando Jacovine Lopes · Viçosa – MG</p>
+  </div>
+</footer>
+<script src="../../assets/app.js" defer></script>
+</body>
+</html>
