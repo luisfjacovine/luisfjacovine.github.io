@@ -19,7 +19,7 @@ chamada_contato: >-
 
 contatos:
   - texto: LinkedIn
-    url: ""          # pendente: link do perfil
+    url: https://www.linkedin.com/in/dadosbi-luisfjacovine/
     estilo: primario
   - texto: GitHub
     url: https://github.com/luisfjacovine

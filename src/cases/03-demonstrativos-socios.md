@@ -8,6 +8,12 @@ frente: BI
 contexto: Consultoria de BI
 capa_numero: "Zero"
 capa_rotulo: "intervenção manual nos relatórios mensais"
+capa: img/demonstrativos-financeiros-socios/dre-resumida.webp
+imagens:
+  - src: img/demonstrativos-financeiros-socios/dre-resumida.webp
+    legenda: DRE resumida com EBITDA, lucro líquido e margens mês a mês (valores ocultos).
+  - src: img/demonstrativos-financeiros-socios/visao-tatica.webp
+    legenda: Visão tática do saldo realizado e projetado por natureza financeira (valores e contas ocultos).
 ordem: 3
 stack: [Power BI, DAX, TOTVS RM, SQL, ETL]
 fluxo:

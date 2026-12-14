@@ -8,6 +8,14 @@ frente: BI
 contexto: Consultoria de BI
 capa_numero: "5 ERPs → 1"
 capa_rotulo: "7 empresas numa visão financeira só"
+capa: img/visao-financeira-7-empresas/dre-resumida.webp
+imagens:
+  - src: img/visao-financeira-7-empresas/dre-resumida.webp
+    legenda: DRE resumida com realizado, orçado e análise vertical, ao lado do preço médio de compra, venda e margem (valores ocultos).
+  - src: img/visao-financeira-7-empresas/fluxo-de-caixa.webp
+    legenda: Fluxo de caixa mensal por natureza, do saldo inicial ao saldo final acumulado (valores ocultos).
+  - src: img/visao-financeira-7-empresas/aging-a-pagar.webp
+    legenda: Aging de contas a pagar, com vencidos e a vencer por semana e faixas de atraso (valores ocultos).
 ordem: 1
 stack: [Power BI, DAX, SQL, Python, Pentaho, PowerShell]
 fluxo_titulo: Arquitetura do pipeline
